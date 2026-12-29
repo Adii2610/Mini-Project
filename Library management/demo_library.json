@@ -1,0 +1,30 @@
+{
+    "books": [
+        {
+            "book_id": 1,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "availability": false
+        }
+    ],
+    "members": [
+        {
+            "member_id": 1,
+            "name": "Aditya",
+            "email": "student@example.com",
+            "borrowed_books": [
+                1
+            ],
+            "borrowed_limit": 3,
+            "borrowing_history": [],
+            "member_type": "StudentMember"
+        }
+    ],
+    "loans": {
+        "1": {
+            "member_id": 1,
+            "issue_date": "2026-12-30",
+            "due_date": "2027-01-13"
+        }
+    }
+}
